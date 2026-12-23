@@ -1,13 +1,15 @@
 {
-    "name": "helpershiftplaner",
-    "short_name": "helpershiftplaner",
+    "name": "Vereins-Schichtplaner",
+    "short_name": "Schichtplaner",
+    "lang": "de",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "plan a helpershift",
+    "background_color": "#1E88E5",
+    "theme_color": "#1E88E5",
+    "description": "Helferschichten, Spieltage, Mannschaften und Tauschanfragen einfach im Verein organisieren.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
+    "categories": ["sports", "productivity", "utilities"],
     "icons": [
         {
             "src": "icons/Icon-192.png",
